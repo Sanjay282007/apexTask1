@@ -1,0 +1,115 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9; 
+    color: #333;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    width: 90%;
+    max-width: 400px;
+    background-color: white;
+    padding: 30px; 
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 { 
+    color: #007bff; 
+    font-size: 1.8em; 
+    margin-bottom: 10px; 
+}
+
+p { 
+    font-size: 1em; 
+    line-height: 1.6; 
+    margin-top: 15px; 
+    margin-bottom: 15px; 
+}
+
+img {
+    width: 150px; 
+    height: 150px; 
+    object-fit: cover;
+    border-radius: 50%; 
+    border: 4px solid #007bff;
+    margin: 0 auto 20px auto; 
+    display: block;
+}
+
+a { 
+    color: #28a745; 
+    text-decoration: none; 
+    font-weight: bold; 
+}
+
+a:hover { 
+    text-decoration: underline; 
+}
+
+#alertButton {
+    padding: 10px 20px; 
+    background-color: #ffc107; 
+    color: #333; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    font-size: 1em; 
+    font-weight: bold; 
+    transition: background-color 0.3s;
+}
+
+#alertButton:hover { 
+    background-color: #e0a800; 
+}
+
+.modal {
+    display: none; 
+    position: fixed; 
+    z-index: 1000; 
+    left: 0;
+    top: 0;
+    width: 100%; 
+    height: 100%;
+    overflow: auto; 
+    background-color: rgba(0,0,0,0.5); 
+    backdrop-filter: blur(3px);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto; 
+    padding: 30px;
+    border: 1px solid #888;
+    width: 80%; 
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    position: relative;
+    animation: fadeIn 0.5s;
+}
+
+.close-btn {
+    color: #aaa;
+    float: right; 
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
